@@ -61,7 +61,7 @@ For the MCP server, Claude was also the **test client**: it built real sites thr
 
 ## What I never hand to the agent
 
-- **Auth and payments.** I write these myself and test them by hand. With Clipmetry that meant Razorpay subscriptions in INR and USD. With the Greta app it meant StoreKit 2 and Google Play Billing.
+- **Auth and payments.** I write these myself and test them by hand. With Clipmetry that meant Razorpay subscriptions in INR and USD. With the Greta app it meant App Store and Google Play subscriptions.
 - **The final decision on a diff.** The agent proposes. I approve.
 - **What counts as done.** The plan sets it, and I check it.
 

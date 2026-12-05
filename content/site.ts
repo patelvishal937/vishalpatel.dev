@@ -17,7 +17,7 @@ export const site = {
   email: "patelvishal93137@gmail.com",
   linkedin: "https://www.linkedin.com/in/patel-vishal-b46b2b240/",
   resume: "/resume.pdf", // built from resume/resume.html with `npm run resume`
-  updated: "2026-11-26", // bump when the site content changes (sitemap lastmod)
+  updated: "2026-12-02", // bump when the site content changes (sitemap lastmod)
   url: "https://vishalpatel-dev.vercel.app", // live site; change here if a custom domain is added
   tagline: "I build AI-powered products, from mobile apps to the tools AI agents use.",
   intro:
@@ -56,7 +56,7 @@ export const experience = [
 export const alsoBuilt = [
   { title: "Landing Page Generation", text: "A product brief goes in, a deploy-ready, conversion-focused page comes out in one step." },
   { title: "Marketplace Engine", text: "Search, preview and clone Greta templates in the app or through MCP agents." },
-  { title: "Quest SDKs", text: "Three AI gamification SDKs (Flutter on pub.dev, SwiftUI, Compose) with server-driven UI, so flow changes need zero releases." },
+  { title: "Quest SDKs", text: "Gamification SDKs (Flutter on pub.dev, SwiftUI, Compose) for onboarding, quizzes, streaks and referrals. Questions and copy come from the dashboard, so content changes ship without an app release." },
   { title: "Higgsfield connector", text: "AI visuals for generated sites, so one prompt can become a cinematic site." },
 ];
 
@@ -64,7 +64,7 @@ export const howIBuild =
   "AI writes a lot of my code, but the engineering is still mine. I design the system, split the work into phases, and let Claude Code and Cursor build each one. Then I review every diff, test it on real devices, and write the parts that can't be wrong, like auth and payments, by hand.";
 
 export const stack = [
-  { group: "Mobile", items: "Flutter, Dart, SwiftUI, Jetpack Compose, Bloc/Cubit, Provider, Riverpod, GetIt, GoRouter, clean architecture, StoreKit 2 and Play Billing, App Store and Play Store releases" },
+  { group: "Mobile", items: "Flutter, Dart, SwiftUI, Jetpack Compose, Bloc/Cubit, Provider, Riverpod, GetIt, GoRouter, clean architecture, in-app purchases (App Store, Google Play, RevenueCat), App Store and Play Store releases" },
   { group: "Web and backend", items: "React, Next.js, TypeScript, Tailwind, Node.js, Express, PostgreSQL, Supabase, Firebase, REST APIs" },
   { group: "AI", items: "Claude Code, Cursor, MCP servers, custom skills, agent orchestration, LLM APIs (Gemini, multi-model), token streaming, code-generation pipelines" },
   { group: "3D and motion", items: "Three.js and WebGL scenes with .glb models, scroll-driven camera motion" },

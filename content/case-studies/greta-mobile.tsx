@@ -53,8 +53,8 @@ export default function GretaMobileBody() {
 
       <Section title="What I built">
         <ul>
-          <li><strong>Prompt-to-app chat</strong> with a model switch, stop-generation and rollback, and LLM tokens streamed over AWS Lambda for a live code preview.</li>
-          <li><strong>Credits, plans and top-ups</strong> with StoreKit 2 and Google Play Billing subscriptions, live on both stores, plus a credit history page.</li>
+          <li><strong>Prompt-to-app chat</strong> with a model switch, stop-generation and rollback, with the agent's output streamed live over server-sent events and a live preview of the app as it builds.</li>
+          <li><strong>Credits, plans and top-ups</strong> with in-app subscriptions on the App Store and Google Play (Flutter's in_app_purchase with server-side receipt checks, later RevenueCat), plus a credit history page.</li>
           <li><strong>Engagement</strong>: daily streaks, challenges and a spin-the-wheel reward.</li>
           <li><strong>Workspace features</strong> shipped across releases: knowledge base, team collaboration, template marketplace, assets manager, #mention attachments and push notifications.</li>
           <li><strong>Monitoring</strong> with Sentry for errors and Google Analytics for usage.</li>

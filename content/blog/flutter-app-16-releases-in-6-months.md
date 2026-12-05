@@ -1,9 +1,9 @@
 ---
 title: Shipping a Flutter app to the App Store and Google Play 16 times in 6 months
 seoTitle: Flutter app: 16 store releases in 6 months
-description: How I took Greta AI from web-only to a Flutter app on iOS and Android: 16 store releases in six months, BLoC, LLM streaming, StoreKit 2 and Play Billing.
+description: How I took Greta AI from web-only to a Flutter app on iOS and Android: 16 store releases in six months, BLoC, live AI streaming and in-app purchases.
 date: 2026-11-26
-keywords: Flutter developer, shipping a Flutter app, Flutter App Store Google Play release, Flutter in-app purchase, StoreKit 2 Flutter, Google Play Billing Flutter, Flutter BLoC clean architecture, Flutter AI app
+keywords: Flutter developer, shipping a Flutter app, Flutter App Store Google Play release, Flutter in-app purchase, Flutter subscriptions App Store Google Play, Flutter SSE streaming, Flutter BLoC clean architecture, Flutter AI app
 ---
 
 Greta started as a web product: describe an app, get a working project you can preview and deploy. But ideas do not wait for a laptop. On mobile web, **43% of users dropped off** before finishing a key project action, and mobile NPS was **minus 18**.
@@ -25,11 +25,11 @@ With 16 releases, that split paid off. Each release touched a few features, and 
 
 ## Streaming AI output to a phone
 
-The core screen is a chat: you describe what you want and keep refining it. LLM tokens stream to the app over **AWS Lambda**, so you watch the build happen with a live code preview. You can switch the AI model at runtime, stop a generation, roll back, and deploy with one tap.
+The core screen is a chat: you describe what you want and keep refining it. The agent's output streams to the app as **server-sent events** over a single HTTP request. I parse each event into a typed Dart class (text, reasoning, tool call, file change, done) and the screen reacts to each one, so you watch the build happen with a live preview. You can stop a generation and deploy with one tap, and on the lifetime-deal plan you can also switch the AI model and roll back.
 
 ## In-app purchases on two stores
 
-Credits and plans needed real in-app purchases: **StoreKit 2** on iOS and **Google Play Billing** on Android, both live in the same Flutter codebase.
+Credits and plans needed real in-app purchases on the **App Store** and **Google Play**, both from the same Flutter codebase. The first version used Flutter's `in_app_purchase` plugin with receipts checked on our server; the newer plans run on **RevenueCat**.
 
 Payments are one of the parts I never leave to an AI agent. I write them myself and test them by hand on real devices.
 
@@ -64,11 +64,11 @@ As of November 2026:
 
 ### Is Flutter good for an AI app with streaming output?
 
-It worked well for us. One codebase covered iOS and Android, and streamed LLM tokens render as they arrive, so people see the build happen live.
+It worked well for us. One codebase covered iOS and Android, and streamed AI output renders as it arrives, so people see the build happen live.
 
-### Can one Flutter app handle StoreKit 2 and Google Play Billing?
+### Can one Flutter app handle App Store and Google Play subscriptions?
 
-Yes. Greta's app ships StoreKit 2 on iOS and Google Play Billing on Android from one Flutter codebase.
+Yes. Greta's app sells subscriptions and credit top-ups on both stores from one Flutter codebase. Verify every purchase on your server before you grant anything.
 
 The full story, with real screens from the app, is in the [Greta AI mobile app case study](/work/greta-mobile).
 

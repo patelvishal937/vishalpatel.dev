@@ -23,7 +23,7 @@ export default function ClipmetryBody() {
         <BrowserShot src="/shots/clipmetry-outliers.webp" alt="Clipmetry outlier feed with scores, views and brief status" url="clipmetry.com/dashboard/outliers" w={1459} h={812} />
       </Panel>
 
-      <Panel caption="AI briefs with hooks and a script skeleton · a 30-day calendar built from proven outliers">
+      <Panel caption="AI briefs with hooks and a script skeleton · a calendar of the outliers in your niche">
         <div className="row">
           <BriefCard />
           <CalendarCard />
@@ -35,7 +35,7 @@ export default function ClipmetryBody() {
           <li><strong>Outlier feed</strong> ranking posts across all tracked competitors.</li>
           <li><strong>Hook and trigger analysis</strong> with Gemini: the first three seconds transcribed, the format and the psychological trigger named.</li>
           <li><strong>Briefs and scripts</strong>: three hooks, a script skeleton, caption, hashtags and thumbnail notes.</li>
-          <li><strong>30-day calendar</strong> exportable to CSV or Notion, plus <strong>viral alerts</strong> by email when a post passes 5x baseline.</li>
+          <li><strong>Outlier calendar</strong> that lays out every flagged post by the day it went out, so you can see when your niche hits.</li>
           <li><strong>Plans and billing</strong>: Free, Pro and Agency with Razorpay, INR in India and USD elsewhere.</li>
         </ul>
       </Section>
@@ -52,7 +52,7 @@ export default function ClipmetryBody() {
             { title: "Supabase", note: "Postgres store and auth" },
             { title: "Scoring", note: "trimmed 30-day median baseline" },
             { title: "Gemini", note: "hook, format, trigger, brief" },
-            { title: "App", note: "feed, briefs, calendar, alerts" },
+            { title: "App", note: "feed, briefs, calendar" },
           ]}
         />
       </Panel>

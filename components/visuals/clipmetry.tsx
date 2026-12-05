@@ -107,7 +107,7 @@ const planned = new Set([1, 3, 5, 8, 10, 12, 15, 17, 19, 22, 24, 26]);
 export function CalendarCard() {
   return (
     <div className="card" style={{ maxWidth: 340, background: "#0f1117" }}>
-      <div className="k" style={{ color: blue, fontWeight: 500 }}>30-day calendar</div>
+      <div className="k" style={{ color: blue, fontWeight: 500 }}>Outlier calendar</div>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(7,minmax(0,1fr))", gap: 5 }}>
         {Array.from({ length: 28 }, (_, i) => (
           <div key={i} style={{ aspectRatio: "1", borderRadius: 6, background: planned.has(i) ? "#2563eb" : "#1a1d25", display: "grid", placeItems: "center", fontSize: 9, color: "#9ca3af" }}>
@@ -115,7 +115,7 @@ export function CalendarCard() {
           </div>
         ))}
       </div>
-      <p style={{ marginTop: 12 }}>Each blue day is a planned Reel built from a proven outlier. Export to CSV or Notion.</p>
+      <p style={{ marginTop: 12 }}>Each blue day had a post that beat its account's own baseline. Open a day to see the posts.</p>
     </div>
   );
 }
